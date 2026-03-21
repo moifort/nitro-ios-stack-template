@@ -115,6 +115,25 @@ export default defineEventHandler(async (event) => {
 })
 ```
 
+## Response Schemas (Codegen)
+
+Every response type should have a corresponding Zod schema in `server/api-schema/` that describes the wire format. These schemas feed the Swift codegen pipeline — see [API Codegen](api-codegen.md) for the full guide.
+
+```ts
+// server/api-schema/wine.ts
+import { z } from 'zod'
+
+export const wineSchema = z.object({
+  id: z.string(),           // WineId → string on the wire
+  name: z.string(),
+  color: z.string(),
+  price: z.number(),         // Eur → number on the wire
+  createdAt: z.string().datetime(), // Date → ISO 8601 string on the wire
+})
+```
+
+Register in `server/api-schema/index.ts` to include in generation.
+
 ## Key Rules
 
 1. **Validate at the route boundary** — Use Zod/branded constructors on all input. Evans: Anti-Corruption Layer — the route is the boundary where external data is translated into trusted domain types.

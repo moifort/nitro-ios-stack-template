@@ -128,6 +128,7 @@ The `docs/` folder contains detailed guides for going further:
 | [Domain Guide](docs/domain-guide.md) | Step-by-step: adding a new feature to the backend |
 | [iOS Guide](docs/ios-guide.md) | How the iOS app is structured, adding new screens |
 | [API Patterns](docs/api-patterns.md) | Writing API endpoints (GET, POST, PUT, DELETE) |
+| [API Codegen](docs/api-codegen.md) | Generating Swift types from backend schemas |
 | [Migrations](docs/migrations.md) | Adding data migrations |
 | [Error Handling](docs/error-handling.md) | How errors are managed across the stack |
 | [Code Style](docs/code-style.md) | Coding rules and conventions |

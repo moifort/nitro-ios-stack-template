@@ -23,5 +23,9 @@ xcuserdata/
 # IDE
 .idea/
 
+# Generated files (API codegen)
+shared/api-schemas.json
+ios/*/Generated/
+
 # Claude Code
 .claude/

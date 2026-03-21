@@ -81,6 +81,17 @@ See [docs/migrations.md](docs/migrations.md) for full guide.
 
 See [docs/ios-guide.md](docs/ios-guide.md) for full iOS guide.
 
+## API Type Codegen
+
+- **Generate all**: `bun run generate` (runs both steps below)
+- **Export JSON Schema**: `bun run generate:schema` (Zod → `shared/api-schemas.json`)
+- **Generate Swift types**: `bun run generate:swift` (JSON Schema → `ios/MyApp/Generated/APITypes.swift`)
+- Response schemas live in `server/api-schema/*.ts` — describe the **wire format** (primitives, not branded types)
+- Schema keys in `server/api-schema/index.ts` = Swift struct names
+- Run `bun run generate` after changing any response type, and after merging branches
+
+See [docs/api-codegen.md](docs/api-codegen.md) for full guide.
+
 ## Code Style
 
 - **Never type return values** — let TypeScript infer

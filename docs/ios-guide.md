@@ -15,6 +15,8 @@ ios/MyApp/
 ├── ContentView.swift       # Root view
 ├── Assets.xcassets/        # App icon, accent color
 ├── Settings.bundle/        # Settings app preferences
+├── Generated/
+│   └── APITypes.swift      # Auto-generated response types (do not edit)
 ├── Shared/
 │   ├── APIClient.swift     # HTTP client (generic, Bearer auth)
 │   ├── ErrorReporting.swift # Sentry error reporting
